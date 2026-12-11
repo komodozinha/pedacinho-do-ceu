@@ -127,7 +127,7 @@ footer {
   .memory-note { padding: 27px 25px; width: 94%; }
   .note-left { margin-left: 0; }
   .note-right { margin-right: 0; }
-  .photo-card, .photo-two, .photo-three { width: 92%; }
+  .photo-card { width: 92%; }
   .cloud-three { display: none; }
 }
 
